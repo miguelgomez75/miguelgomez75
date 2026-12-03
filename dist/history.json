@@ -478,5 +478,11 @@
     "date": "2026-12-03",
     "mood": "sleeping",
     "count": 0
+  },
+  {
+    "ts": "2026-12-03T08:30:56Z",
+    "date": "2026-12-03",
+    "mood": "waking_up",
+    "count": 1
   }
 ]
